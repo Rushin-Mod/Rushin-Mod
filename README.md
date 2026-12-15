@@ -2,7 +2,7 @@
 
 <p align="center">
   <code>B.Tech Computer Science and Engineering @ Ahmedabad University</code><br>
-  <code>C++ | Python | Embedded | CUDA | ML | Medical Imaging</code>
+  <code>C++ | Python | Embedded | CUDA | BN | Medical Imaging</code>
 </p>
 
 ```cpp

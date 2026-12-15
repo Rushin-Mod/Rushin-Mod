@@ -15,7 +15,7 @@ struct Developer {
     std::string university = "Ahmedabad University";
     std::string degree     = "B.Tech Computer Science and Engineering";
 
-    std::vector<std::string> languages = {"C++", "C", "Python", "JavaScript", "Verilog"};
+    std::vector<std::string> languages = {"C++", "C", "Python", "JavaScript", "CUDA", "Verilog"};
     std::vector<std::string> hardware  = {"ATmega16", "ESP32", "Arduino"};
     std::vector<std::string> interests = {
         "Embedded systems", "GPU computing", "Probabilistic graphical models",

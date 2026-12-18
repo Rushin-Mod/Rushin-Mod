@@ -66,7 +66,7 @@ int main() {
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
     </td>
     <td width="50%" align="center" valign="top">
-      <h3>WA Sender</h3>
+      <h3><a href="https://github.com/Rushin-Mod/WA_Bulk_Msg">WA Sender</a></h3>
       <p align="center"><code>$ cat wa-sender/README</code><br><code>Windows desktop app for bulk</code><br><code>WhatsApp messages from a number</code><br><code>list, with attachment support.</code></p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" />

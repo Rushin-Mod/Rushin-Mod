@@ -1,0 +1,39 @@
+name: Update lines-of-code table
+
+on:
+  schedule:
+    - cron: "0 * * * *"   # every hour
+  workflow_dispatch:      # run it by hand from the Actions tab
+
+concurrency:
+  group: loc
+  cancel-in-progress: true
+
+jobs:
+  loc:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install tokei
+        run: |
+          curl -sSL https://github.com/XAMPPRocky/tokei/releases/download/v12.1.2/tokei-x86_64-unknown-linux-gnu.tar.gz \
+            | sudo tar xz -C /usr/local/bin tokei
+          tokei --version
+
+      - name: Count lines and update README
+        env:
+          # Add a LOC_TOKEN secret (classic PAT, scope: repo) to include private repos
+          GH_TOKEN: ${{ secrets.LOC_TOKEN || secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: bash .github/scripts/loc.sh
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update lines-of-code table" || exit 0
+          git push

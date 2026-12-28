@@ -54,10 +54,12 @@ int main() {
       <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
     </td>
     <td width="50%" align="center" valign="top">
-      <h3><a href="https://github.com/Rushin-Mod/GameBoy">GameBoy</a></h3>
-      <p align="center"><code>$ cat gameboy/README</code><br><code>Game Boy emulator that aims to</code><br><code>run most Game Boy ROMs.</code></p>
-      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-    </td>
+  <h3><a href="https://github.com/Rushin-Mod/HemiSight">HemiSight</a></h3>
+  <p align="center"><code>$ cat hemisight/README</code><br><code>Brain tumor detection and 3D</code><br><code>analysis from T1w MRI scans.</code></p>
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+</td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">

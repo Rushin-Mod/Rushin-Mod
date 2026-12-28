@@ -129,4 +129,18 @@ int main() {
 </p>
 
 <!-- LOC:START -->
+```text
+$ tokei ~/repos --sort code      # 18,209 lines of code across 7 repos
+
+Python                10,087  ██████████████░░░░░░░░░░░   55.4%
+JavaScript             2,404  ███░░░░░░░░░░░░░░░░░░░░░░   13.2%
+C++                    2,309  ███░░░░░░░░░░░░░░░░░░░░░░   12.7%
+CSS                    1,294  ██░░░░░░░░░░░░░░░░░░░░░░░    7.1%
+C                      1,155  ██░░░░░░░░░░░░░░░░░░░░░░░    6.3%
+Jupyter Notebook         439  █░░░░░░░░░░░░░░░░░░░░░░░░    2.4%
+HTML                     369  █░░░░░░░░░░░░░░░░░░░░░░░░    2.0%
+Shell                     96  ░░░░░░░░░░░░░░░░░░░░░░░░░    0.5%
+Other                     56  ░░░░░░░░░░░░░░░░░░░░░░░░░    0.3%
+```
+<sub>Lines of code (blank lines and comments excluded), updated 28 Dec 2026, 22:38 IST</sub>
 <!-- LOC:END -->

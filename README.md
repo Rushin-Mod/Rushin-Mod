@@ -126,7 +126,7 @@ int main() {
 
 ## $ git log --stat
 
-<p>
+<p align="center">
   <img height="160" src="https://github-stats-extended.vercel.app/api?username=Rushin-Mod&show_icons=true&theme=dark&hide_border=true" alt="GitHub stats" />
 </p>
 

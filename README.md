@@ -177,9 +177,7 @@ int main() {
   </picture>
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center">
+<td align="center">
 
 <!-- LOC:START -->
 ```text
@@ -199,5 +197,3 @@ Other                     56  ░░░░░░░░░░░░░░░░�
 <!-- LOC:END -->
 
   </td>
-  </tr>
-</table>

@@ -6,7 +6,7 @@
 </p>
 
 ```cpp
-// about_me.cpp
+// whoami.cpp
 #include <string>
 #include <vector>
 

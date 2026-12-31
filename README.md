@@ -193,7 +193,6 @@ HTML                     369  █░░░░░░░░░░░░░░░�
 Shell                     96  ░░░░░░░░░░░░░░░░░░░░░░░░░    0.5%
 Other                     56  ░░░░░░░░░░░░░░░░░░░░░░░░░    0.3%
 ```
-<sub>Lines of code (blank lines and comments excluded), updated 29 Dec 2026, 14:36 IST</sub>
 <!-- LOC:END -->
 
   </td>

@@ -181,7 +181,7 @@ int main() {
 
 <!-- LOC:START -->
 ```text
-$ tokei ~/repos --sort code      # 18,411 lines of code across 7 repos
+$ tokei ~/repos --sort code      # 18,410 lines of code across 7 repos
 
 Python                10,300  ██████████████░░░░░░░░░░░   55.9%
 JavaScript             2,393  ███░░░░░░░░░░░░░░░░░░░░░░   13.0%
@@ -189,10 +189,11 @@ C++                    2,309  ███░░░░░░░░░░░░░�
 CSS                    1,294  ██░░░░░░░░░░░░░░░░░░░░░░░    7.0%
 C                      1,155  ██░░░░░░░░░░░░░░░░░░░░░░░    6.3%
 Jupyter Notebook         439  █░░░░░░░░░░░░░░░░░░░░░░░░    2.4%
-HTML                     369  █░░░░░░░░░░░░░░░░░░░░░░░░    2.0%
+HTML                     368  ░░░░░░░░░░░░░░░░░░░░░░░░░    2.0%
 Shell                     96  ░░░░░░░░░░░░░░░░░░░░░░░░░    0.5%
 Other                     56  ░░░░░░░░░░░░░░░░░░░░░░░░░    0.3%
 ```
+<sub>Lines of code (blank lines and comments excluded), updated 01 Jan 2027, 10:55 IST</sub>
 <!-- LOC:END -->
 
   </td>
